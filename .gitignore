@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.tsbuildinfo
+work/*.log
+work/*.err
+.env
+.env.*
+!.env.example
